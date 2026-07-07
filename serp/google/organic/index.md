@@ -1,0 +1,23 @@
+---
+type: Index
+title: serp - google - organic - Index
+description: Navigation index for the serp/google/organic section of the DataForSEO API wiki.
+resource: https://docs.dataforseo.com/v3
+tags: [index, serp]
+timestamp: 2026-07-07T07:51:16.503Z
+---
+
+# serp - google - organic - Index
+
+Up: [parent index](../index.md)
+
+## Pages
+
+- [overview](overview.md)
+- [task post](task_post.md)
+- [tasks ready](tasks_ready.md)
+
+## Subsections
+
+- [live](live/index.md)
+- [task get](task_get/index.md)
